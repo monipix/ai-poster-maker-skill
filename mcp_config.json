@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://poster-maker.plugins.monipix.com/mcp"
+    }
+  }
+}
