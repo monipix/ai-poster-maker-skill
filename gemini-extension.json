@@ -1,0 +1,12 @@
+{
+  "name": "monipix-poster-maker",
+  "version": "1.0.0",
+  "description": "Create event, movie, concert, conference, and promotional posters with crisp typography and custom aspect ratios via Monipix.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://poster-maker.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}

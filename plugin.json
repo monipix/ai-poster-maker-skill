@@ -1,0 +1,18 @@
+{
+  "name": "monipix-poster-maker",
+  "displayName": "Monipix: Poster Maker",
+  "version": "1.0.0",
+  "description": "Create event, movie, concert, conference, and promotional posters with crisp typography and custom aspect ratios via Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/",
+  "repository": "https://github.com/monipix/ai-poster-maker-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Design a 2:3 concert poster with headline 'MIDNIGHT JAZZ' and date 'Dec 20 \u00b7 Blue Note'",
+    "Quote the credits for 2 minimalist art exhibition posters in 3:4",
+    "Create a movie poster featuring my uploaded photo with headline 'HORIZON ZERO'"
+  ]
+}
